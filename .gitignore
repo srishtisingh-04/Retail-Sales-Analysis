@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Cursor/agent artifacts
+.cursor/
+.agent-tools/
+
+# Data and outputs (keep placeholder only)
+data/*
+!data/.gitkeep
+Superstore.csv
+Superstore_cleaned.csv
+*.pbix
+
+# Logs
+*.log
